@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Hugo 0.72.0">
+  <title>TIENDA EN LINEA</title>
+
+  <link rel="stylesheet" href="../PAGINA - TIENDA EN LINEA/css/carusel.css">
+  <link rel="canonical" href="https://v5.getbootstrap.com/docs/5.0/examples/carousel/">
+
+
+
+  <!-- Bootstrap core CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+    integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+    integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- Custom styles for this template -->
+  <link href="carousel.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">LIBRERIA VICTORIA</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav mr-auto mb-2 mb-md-0">
+            <li class="nav-item active">
+              <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="novedades-index.html">NOVEDADES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="album-index.html">COLECCIONES</a>
+            </li>
+
+             <!-- <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <img src="IMG/user.png" class="rounded-circle" width="40" height="40"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#loginModal"
+                   alt="Usuario">
+            </li>
+          </ul> -->
+
+          <form class="d-flex">
+            <input class="form-control mr-2" type="search" placeholder="Buscar por titulo, etc..." aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<!-- MODAL LOGIN -->
+<!--   <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-white text-dark shadow">
+        <div class="modal-header">
+          <h5 class="modal-title">Iniciar sesión</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Usuario</label>
+              <input type="text" class="form-control" placeholder="Introduce tu usuario">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Contraseña</label>
+              <input type="password" class="form-control" placeholder="Introduce tu contraseña">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Entrar</button>
+          </form>
+          <hr>
+          <p class="text-center">¿No tienes cuenta? <a href="#">Registrarse</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+ -->
+  <main>
+
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#myCarousel" data-slide-to="1"></li>
+        <li data-target="#myCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img 
+          src="IMG/pezibear-book-8643905_1280.jpg"
+          class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#777" />
+          <div class="container">
+            <div class="carousel-caption text-left">
+              <h1>LIBRERIA VICTORIA</h1>
+              <p>Librería Victoria es un espacio dedicado a promover la lectura y compartir la riqueza de la literatura colombiana. Nuestro objetivo es acercar a los lectores a historias, autores y obras que reflejan la cultura, la identidad y la creatividad de Colombia. 
+                <br>
+                <br>
+                Ofrecemos una selección de libros pensada para quienes disfrutan descubrir nuevas lecturas y mantener viva la pasión por los libros. En Librería Victoria creemos que cada libro es una oportunidad para aprender, imaginar y conectar con nuevas ideas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img 
+          src="IMG/elifrancis-books-1163695_1280.jpg"
+          class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#777" />
+
+          <div class="container">
+            <div class="carousel-caption">
+              <h1>NOVEDADES</h1>
+              <p>En esta sección encontrarás las últimas novedades de la literatura colombiana. Aquí reunimos libros recientes de autores colombianos que destacan por sus historias, su creatividad y su aporte a la cultura del país.</p>
+              <p><a class="btn btn-lg btn-primary" href="novedades-index.html" role="button">Ver más</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+          src="IMG/mirkostoedter-library-7720589_1280.jpg"
+          class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#777" />
+
+          <div class="container">
+            <div class="carousel-caption text-right">
+              <h1>Explora nuestra colección</h1>
+              <p>Descubre los libros disponibles y encuentra tu próxima lectura favorita. En nuestra galería podrás ver los títulos en venta, conocer a sus autores y explorar historias que reflejan la riqueza de la literatura colombiana.</p>
+              <p><a class="btn btn-lg btn-primary" href="album-index.html" role="button">Ver libros</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+
+
+    <!-- Marketing messaging and featurettes
+  ================================================== -->
+    <!-- Wrap the rest of the page in another container to center all the content. -->
+
+    <div class="container marketing">
+
+      <!-- Three columns of text below the carousel -->
+      <div class="row">
+        <div class="col-lg-4">
+          <img 
+          src="IMG/portada_que-viva-la-musica_andres-caicedo-estela_202511252158.webp"
+          class="bd-placeholder-img rounded-circle img-1" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" role="img" focusable="img">
+                        <rect width="100%" height="100%" fill="#777" /><text x="50%" y="50%" fill="#777" dy=".3em"></text>
+
+          <h2>¡Que Viva la Música!</h2>
+          <p>¡Que viva la música!, de Andrés Caicedo Hoyos, es una de las novelas más representativas de la literatura colombiana contemporánea. Publicada en 1977, la obra retrata la vida juvenil, la música, la rebeldía y la intensidad cultural de la ciudad de Cali.</p>
+          <p><a class="btn btn-secondary" href="#" role="button">Agregar al carrito &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <img 
+          src="IMG/libros-buenos-y-baratos-para-leer-9789583333613-Opio-en-la-nubes-Rafael-Chaparro-Madiedo-gran-outlet-de-libros-1061-2.png"
+          class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#777" /><text x="50%" y="50%" fill="#777" dy=".3em"></text>
+
+          <h2>Opio en las nubes</h2>
+          <p>Opio en las nubes, de Rafael Chaparro Madiedo, es una novela icónica de la literatura colombiana. Con un estilo audaz y experimental, narra la vida urbana, la música y la marginalidad en una Bogotá imaginaria, creando una experiencia literaria intensa y única.</p>
+          <p><a class="btn btn-secondary" href="#" role="button">Agregar al carrito &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+          <img 
+          src="IMG/13_9993e7c8-9b02-4ad5-84f2-85b6fec9bf3a.webp"
+          class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg"
+            aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+
+            <rect width="100%" height="100%" fill="#777" /><text x="50%" y="50%" fill="#777" dy=".3em"></text>
+
+          <h2>Delirio</h2>
+          <p>Delirio, de Laura Restrepo, es una novela intensa que mezcla misterio, drama y pasión. La historia sigue a una mujer la cual esta atrapada en el delirio tras una tragedia familiar, mientras que su familia y la ciudad intentan comprender su mundo interior. </p>
+          <p><a class="btn btn-secondary" href="#" role="button">Agregar al carrito &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+      </div><!-- /.row -->
+
+
+      <!-- START THE FEATURETTES -->
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading">Bienvenido <span class="text-muted">a Librería Victoria</span>
+          </h2>
+          <p class="lead">Descubre un espacio dedicado a los amantes de la lectura y a la riqueza de la literatura colombiana. En Librería Victoria encontrarás una selección especial de libros que conectan historias, cultura y pasión por la lectura. Explora nuestras colecciones y encuentra tu próxima gran historia.</p>
+        </div>
+        <div class="col-md-5">
+          <img
+          src="IMG/libreria colombia.webp"
+           class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" xmlns="http://www.w3.org/2000/svg" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#eee" /><text x="50%" y="50%" fill="#aaa" dy=".3em"></text>
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7 order-md-2">
+          <h2 class="featurette-heading">Descubre <span class="text-muted">Nuevas Historias</span></h2>
+          <p class="lead">Explora nuestra colección de libros y encuentra títulos que inspiran, emocionan y despiertan la imaginación. En Librería Victoria siempre hay una nueva historia esperando por ti.</p>
+        </div>
+        <div class="col-md-5 order-md-1">
+          <img
+          src="IMG/banner-obras-colombianas.webp"
+          class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" xmlns="http://www.w3.org/2000/svg" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#eee" /><text x="50%" y="50%" fill="#aaa" dy=".3em"></text>
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette">
+        <div class="col-md-7">
+          <h2 class="featurette-heading">Vive la Magia <span class="text-muted">de los Libros</span></h2>
+          <p class="lead">Cada libro es una puerta a nuevas experiencias y emociones. Aquí encontrarás historias que te harán soñar, aprender y conectar con la riqueza de la literatura colombiana y del mundo. Explora nuestra selección y déjate llevar por la magia de la lectura, donde cada página es un viaje único.</p>
+        </div>
+        <div class="col-md-5">
+          <img
+          src="IMG/pngtree-mystical-glowing-book-magic-and-fantasy-image_16270117.jpg"
+          class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500"
+            height="500" xmlns="http://www.w3.org/2000/svg" aria-label="Placeholder: 500x500"
+            preserveAspectRatio="xMidYMid slice" role="img" focusable="false">
+            <rect width="100%" height="100%" fill="#eee" /><text x="50%" y="50%" fill="#aaa" dy=".3em"></text>
+          </svg>
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <!-- /END THE FEATURETTES -->
+
+    </div><!-- /.container -->
+
+
+    <!-- FOOTER -->
+    <footer class="container">
+      <p class="float-right"><a href="index.html">Volver arriba</a></p>
+      <p>&copy; 2017-2020 Company, Inc. &middot; Privacy. Terms</p>
+    </footer>
+ 
+
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> -->
+
+</body>
+
+</html>
